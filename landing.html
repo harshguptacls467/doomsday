@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="An unofficial cinematic Doomsday fan companion.">
+
+    <title>Doomsday HQ | The Last Reality</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/landing.css">
+    <link rel="stylesheet" href="css/cinematic.css">
+
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js">
+    </script>
+
+    <script defer src="js/main.js"></script>
+    <script defer src="js/landing.js"></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header>
+        <a class="brand" href="#hero">
+            D<span>/</span>HQ
+        </a>
+
+        <nav>
+            <a href="#prepare">Watch Planner</a>
+            <a href="#archive">Archive</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button id="sound" aria-pressed="false">
+                Sound Off
+            </button>
+
+            <button id="replay">
+                Replay ↗
+            </button>
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section id="hero" class="hero">
+
+            <div class="layer sky"></div>
+            <div class="layer glow"></div>
+
+            <div class="hero-title">
+
+                <p>THE MULTIVERSE SAGA / UNOFFICIAL FAN EXPERIENCE</p>
+
+                <h1>DOOMSDAY</h1>
+
+                <span>THE LAST REALITY — 001</span>
+
+            </div>
+
+            <img class="doom" src="assets/images/doom.webp" alt="Doctor Doom in silver armor and green cloak">
+
+            <div class="debris" aria-hidden="true"></div>
+
+            <canvas id="particles" aria-hidden="true"></canvas>
+
+            <div class="shade"></div>
+
+            <aside class="hero-copy">
+
+                <p class="mono">01 — THE INCURSION</p>
+
+                <h2>Worlds will<br>collide.</h2>
+
+                <p>Make sure you're ready.</p>
+
+                <button id="enter" class="primary cinematic-cta">
+                    <span>Enter the timeline</span>
+                    <b aria-hidden="true">↗</b>
+                </button>
+
+            </aside>
+
+            <div class="status">
+                <span>●</span> REALITY UNSTABLE
+                <br>
+                <small>UNOFFICIAL FAN PROJECT</small>
+            </div>
+
+        </section>
+
+
+        <!-- PORTAL TRANSITION -->
+
+        <section class="gateway" aria-hidden="true">
+            <div class="ring"></div>
+            <p>TRAVERSING REALITIES</p>
+        </section>
+
+
+        <!-- WATCH PLANNER -->
+
+        <section id="prepare" class="prepare">
+
+            <p class="mono">02 / THE SACRED TIMELINE</p>
+
+            <h2>Know your <em>universe.</em></h2>
+
+            <p>
+                Build a spoiler-free preparation list.
+                These are suggested titles, not official prerequisites.
+            </p>
+
+            <div class="planner">
+
+                <label for="budget">Time available</label>
+
+                <select id="budget">
+                    <option value="180">3 hours</option>
+                    <option value="300" selected>5 hours</option>
+                    <option value="600">10 hours</option>
+                    <option value="1200">20 hours</option>
+                </select>
+
+                <div id="movies"></div>
+
+                <div class="progress">
+                    <i id="bar"></i>
+                </div>
+
+                <p id="progressText" aria-live="polite"></p>
+
+                <button class="primary" id="generate">
+                    Generate my watchlist
+                </button>
+
+                <div id="result" aria-live="polite"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- VISUAL ARCHIVE -->
+
+        <section id="archive">
+
+            <p class="mono">03 / VISUAL ARCHIVE</p>
+
+            <h2>Beyond reality.</h2>
+
+            <div class="archive-grid">
+
+                <button data-image="mirror" data-title="Fractured dimension">
+
+                    <img src="assets/images/mirror.webp" alt="Folded city landscape" loading="lazy">
+
+                    <span>01 / FRACTURED DIMENSION</span>
+
+                </button>
+
+                <button data-image="throne" data-title="The throne">
+
+                    <img src="assets/images/throne.webp" alt="Green illuminated throne room" loading="lazy">
+
+                    <span>02 / THE THRONE</span>
+
+                </button>
+
+                <button data-image="portrait" data-title="Victor von Doom">
+
+                    <img src="assets/images/portrait.webp" alt="Hooded Doctor Doom portrait" loading="lazy">
+
+                    <span>03 / VICTOR VON DOOM</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        DOOMSDAY HQ / Independent fan concept.
+        Not affiliated with Marvel Studios.
+    </footer>
+
+
+    <!-- LIGHTBOX -->
+
+    <dialog id="lightbox">
+        <button id="close">Close ×</button>
+        <img alt="" id="detail">
+        <p id="detailTitle"></p>
+    </dialog>
+
+
+    <!-- CINEMATIC INTRO -->
+
+    <!-- ==================================
+     THE REALITY PARADOX
+=================================== -->
+
+    <!-- ===================================
+     DOOMSDAY — THE COLLISION
+==================================== -->
+
+    <!-- ======================================
+     AVENGERS DOOMSDAY
+     THE LAST INCURSION
+======================================= -->
+
+    <div id="cinematicIntro" role="dialog" aria-modal="true" aria-label="Avengers Doomsday cinematic introduction">
+
+        <!-- COSMIC ENVIRONMENT -->
+
+        <div class="dc-universe">
+
+            <div class="dc-space"></div>
+
+            <div class="dc-nebula"></div>
+
+            <div class="dc-energy"></div>
+
+            <div class="dc-stars" id="dcStars"></div>
+
+        </div>
+
+
+        <!-- DISTANT ASTEROIDS -->
+
+        <div class="dc-debris-back">
+
+            <img src="assets/images/fragment-1-perf.webp" class="dc-rock rock-field-one" alt="">
+
+            <img src="assets/images/fragment-3-perf.webp" class="dc-rock rock-field-two" alt="">
+
+            <img src="assets/images/fragment-2.png" class="dc-rock rock-distant" alt="">
+
+        </div>
+
+
+        <!-- CHARACTER SCENE -->
+
+        <div class="dc-character-stage">
+
+            <div class="dc-character char-loki">
+
+                <img src="assets/images/loki.png" alt="">
+
+            </div>
+
+            <div class="dc-character char-thor">
+
+                <img src="assets/images/thor-optimized.webp" alt="">
+
+            </div>
+
+            <div class="dc-character char-captain">
+
+                <img src="assets/images/captain-perf.webp" alt="">
+
+            </div>
+
+            <div class="dc-character char-wolverine">
+
+                <img src="assets/images/wolverine-perf.webp" alt="">
+
+            </div>
+
+            <div class="dc-character char-reed">
+
+                <img src="assets/images/reed-optimized.webp" alt="">
+
+            </div>
+
+            <div class="dc-character char-doom">
+
+                <img src="assets/images/doom.webp" alt="">
+
+            </div>
+
+        </div>
+
+
+        <!-- ATMOSPHERIC LIGHTING -->
+
+        <div class="dc-light light-green"></div>
+
+        <div class="dc-light light-blue"></div>
+
+        <div class="dc-light light-gold"></div>
+
+
+        <!-- FOREGROUND ASTEROIDS -->
+
+        <div class="dc-debris-front">
+
+            <img src="assets/images/fragment-0-perf.webp" class="dc-rock rock-foreground" alt="">
+
+            <img src="assets/images/fragment-2.png" class="dc-rock rock-secondary" alt="">
+
+        </div>
+
+
+        <!-- SIGNATURE GREEN ASTEROID -->
+
+        <img src="assets/images/fragment-4-perf.webp" class="dc-transition-rock" alt="">
+
+
+        <!-- CINEMATIC OVERLAYS -->
+
+        <div class="dc-vignette"></div>
+
+        <div class="dc-bottom-shade"></div>
+
+        <div class="dc-blackout"></div>
+
+
+        <!-- CHARACTER TYPOGRAPHY -->
+
+        <div class="dc-character-copy">
+
+            <span id="dcChapter"></span>
+
+            <h2 id="dcCharacterName"></h2>
+
+            <p id="dcCharacterTag"></p>
+
+        </div>
+
+
+        <!-- FINAL MOVIE TITLE -->
+
+        <div class="dc-title">
+
+            <p class="dc-title-kicker">
+
+                EVERY UNIVERSE. ONE FATE.
+
+            </p>
+
+            <div class="dc-logo-wrap">
+
+                <img src="assets/images/doomsday-logo-perf.webp" class="dc-logo" alt="Avengers Doomsday">
+
+                <div class="dc-logo-shine"></div>
+
+            </div>
+
+            <p class="dc-title-tag">
+
+                Everything leads to this.
+
+            </p>
+
+        </div>
+
+
+        <!-- MOVIE LETTERBOX -->
+
+        <div class="dc-letterbox dc-bar-top"></div>
+
+        <div class="dc-letterbox dc-bar-bottom"></div>
+
+
+        <!-- INITIAL ENTRY SCREEN -->
+
+        <div class="dc-entry">
+
+            <div class="dc-entry-content">
+
+                <span class="dc-entry-label">
+
+                    THE MULTIVERSE SAGA
+
+                </span>
+
+                <h1>
+
+                    Worlds<br>
+                    <em>will collide.</em>
+
+                </h1>
+
+                <p>
+
+                    An immersive fan experience.
+
+                </p>
+
+                <button id="dcBegin">
+
+                    <span class="dc-play-icon">▷</span>
+
+                    <span>PLAY EXPERIENCE</span>
+
+                    <span class="dc-arrow">↗</span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- PERMANENT INTRO CONTROLS -->
+
+        <div class="dc-top-ui">
+
+            <span class="dc-brand">D/HQ.</span>
+
+            <button id="dcSound" aria-pressed="true">
+
+                SOUND ON
+
+            </button>
+
+        </div>
+
+        <div class="dc-bottom-ui">
+
+            <span>UNOFFICIAL MARVEL FAN EXPERIENCE</span>
+
+            <button id="dcSkip">
+
+                SKIP INTRO ↗
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- BACKGROUND MUSIC -->
+
+    <audio id="bgm" src="assets/audio/bgm.mp3" preload="metadata" loop>
+    </audio>
+
+</body>
+
+</html>

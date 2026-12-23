@@ -1,0 +1,1378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- =====================================
+         DOCUMENT METADATA
+    ====================================== -->
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#050906">
+
+    <title>Avengers — The Final Incursion</title>
+
+    <meta name="description"
+        content="An immersive, cinematic fan experience exploring Doctor Doom, Marvel characters, alternate realities and the Sacred Timeline.">
+
+    <meta name="author" content="Harsh Gupta">
+
+
+    <meta name="robots" content="index, follow">
+
+    <link rel="icon" type="image/webp" href="assets/images/doomsday-logo-perf.webp">
+
+    <meta property="og:type" content="website">
+
+    <meta property="og:title" content="Avengers: Doomsday — The Final Incursion">
+
+    <meta property="og:description"
+        content="Every reality. One fate. An unofficial interactive cinematic fan experience.">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- =====================================
+         GOOGLE FONTS
+    ====================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Cinzel:wght@400;600;800&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+
+
+    <!-- =====================================
+         LENIS CSS
+    ====================================== -->
+
+    <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.32/dist/lenis.css">
+
+
+    <!-- =====================================
+         CORE STYLESHEETS
+    ====================================== -->
+
+    <link rel="stylesheet" href="css/cinematic.css">
+
+    <link rel="stylesheet" href="css/living.css">
+
+    <link rel="stylesheet" href="css/incursion.css">
+
+
+    <!-- =====================================
+         CHARACTER ROSTER
+    ====================================== -->
+
+    <link rel="stylesheet" href="css/roster.css">
+
+    <link rel="stylesheet" href="css/roster-convergence.css">
+
+    <link rel="stylesheet" href="css/roster-single-screen.css">
+
+    <link rel="stylesheet" href="css/roster-polish.css">
+
+
+    <!-- =====================================
+         MULTIVERSE NEXUS
+    ====================================== -->
+
+    <link rel="stylesheet" href="css/gateway.css">
+
+
+    <!-- =====================================
+         SACRED TIMELINE & FINALE
+    ====================================== -->
+
+    <link rel="stylesheet" href="css/timeline.css">
+
+    <link rel="stylesheet" href="css/chapter-final.css">
+
+    <link rel="stylesheet" href="css/timeline-cinematic.css">
+
+<link rel="stylesheet" href="css/mobile.css">
+    <!-- =====================================
+         GSAP CORE
+    ====================================== -->
+
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js">
+    </script>
+
+
+    <!-- =====================================
+         GSAP SCROLLTRIGGER
+    ====================================== -->
+
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js">
+    </script>
+
+
+    <!-- =====================================
+         LENIS SMOOTH SCROLL
+    ====================================== -->
+
+    <script defer src="https://unpkg.com/lenis@1.3.32/dist/lenis.min.js">
+    </script>
+
+
+    <!-- =====================================
+         THREE.JS IMPORT MAP
+    ====================================== -->
+
+    <script type="importmap">
+    {
+        "imports": {
+
+            "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+
+        }
+    }
+    </script>
+
+
+    <!-- =====================================
+         CHAPTER 00 — CINEMATIC LANDING
+    ====================================== -->
+
+    <script defer src="js/cinematic.js"></script>
+
+    <script defer src="js/living.js"></script>
+
+
+    <!-- =====================================
+         CHAPTER 01 — THE RISE OF DOOM
+    ====================================== -->
+
+    <script defer src="js/incursion.js"></script>
+
+
+    <!-- =====================================
+         CHAPTER 02 & 03
+         GATEWAY BEFORE ROSTER — REQUIRED
+    ====================================== -->
+
+    <script defer src="js/gateway.js"></script>
+
+    <script defer src="js/roster.js"></script>
+
+
+    <!-- =====================================
+         CHAPTER 04 — SACRED TIMELINE
+    ====================================== -->
+
+    <script defer src="data/timeline-catalog.js"></script>
+
+    <script defer src="js/timeline-api.js"></script>
+
+    <script defer src="js/timeline-renderer.js"></script>
+
+    <script defer src="js/timeline.js"></script>
+
+
+    <!-- =====================================
+         CHAPTER 05 — FINAL CONVERGENCE
+    ====================================== -->
+
+    <script defer src="js/chapter-final.js"></script>
+
+
+    <!-- =====================================
+         CINEMATIC POLISH
+    ====================================== -->
+
+    <script defer src="js/timeline-polish.js"></script>
+
+
+    <!-- =====================================
+         GLOBAL SMOOTH SCROLL CONTROLLER
+    ====================================== -->
+
+    <script defer src="js/smooth-scroll.js"></script>
+
+</head>
+
+<body>
+
+    <main class="cinema">
+
+
+        <!-- SHOT 01 — METAL -->
+
+        <section class="scene metal-scene">
+
+            <img src="assets/images/doomsday-logo-perf.webp" class="metal-image" alt="">
+
+            <div class="metal-shading"></div>
+
+            <div class="metal-sweep"></div>
+
+            <div class="metal-copy">
+
+                <span>EARTH — 616 / UNKNOWN SIGNAL</span>
+
+                <h2 class="text-mask">
+
+                    <span>INCURSION<br>DETECTED.</span>
+
+                </h2>
+
+            </div>
+
+        </section>
+
+
+        <!-- SHOT 02 — MULTIVERSE -->
+
+        <section class="scene cosmic-scene">
+
+            <div class="cosmic-bg"></div>
+            <div class="audio-energy"></div>
+
+            <img src="assets/images/fragment-0-perf.webp" class="asteroid asteroid-near" alt="">
+
+            <img src="assets/images/fragment-4-perf.webp" class="asteroid asteroid-mid" alt="">
+
+            <img src="assets/images/fragment-2.webp" class="asteroid asteroid-far" alt="">
+
+            <img src="assets/images/fragment-1-perf.webp" class="asteroid asteroid-field" alt="">
+
+            <div class="cosmic-shading"></div>
+
+            <div class="cosmic-copy">
+
+                <small>THE MULTIVERSE SAGA</small>
+
+                <h2>
+
+                    <span class="text-mask">
+
+                        <span>REALITY IS</span>
+
+                    </span>
+
+                    <span class="text-mask">
+
+                        <span>
+
+                            <em>FRACTURING.</em>
+
+                        </span>
+
+                    </span>
+
+                </h2>
+
+            </div>
+
+        </section>
+
+
+        <!-- SHOT 03 — DOCTOR DOOM -->
+
+        <section class="scene doom-scene">
+
+            <div class="doom-bg"></div>
+
+            <div class="doom-portrait"></div>
+
+            <div class="doom-gradient"></div>
+
+            <div class="doom-rim"></div>
+            <div class="audio-doom-light"></div>
+
+            <div class="doom-copy">
+
+                <small>THE LAST REALITY</small>
+
+                <h2>
+
+                    <span class="text-mask">
+
+                        <span>DOOM</span>
+
+                    </span>
+
+                    <span class="text-mask">
+
+                        <span>RISES.</span>
+
+                    </span>
+
+                </h2>
+
+                <p>Everything leads to this.</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SHOT 04 — FINAL TITLE -->
+
+        <section class="scene title-scene">
+
+            <div class="title-bg"></div>
+            <!-- =====================================
+     LIVING POSTER — CHARACTER WORLD
+====================================== -->
+
+            <div class="lp-world" aria-hidden="true">
+
+                <!-- ATMOSPHERE -->
+
+                <div class="lp-atmosphere"></div>
+
+                <div class="lp-halo"></div>
+
+                <div class="lp-orbit lp-orbit-one"></div>
+
+                <div class="lp-orbit lp-orbit-two"></div>
+
+
+                <!-- BACKGROUND CHARACTERS -->
+
+                <div class="lp-character lp-strange">
+                    <img src="assets/images/strange.png" alt="">
+                </div>
+
+                <div class="lp-character lp-wanda">
+                    <img src="assets/images/wanda-perf.webp" alt="">
+                </div>
+
+                <div class="lp-character lp-loki">
+                    <img src="assets/images/loki.png" alt="">
+                </div>
+
+                <div class="lp-character lp-reed">
+                    <img src="assets/images/reed-optimized.webp" alt="">
+                </div>
+
+
+                <!-- MIDGROUND CHARACTERS -->
+
+                <div class="lp-character lp-thor">
+                    <img src="assets/images/thor-optimized.webp" alt="">
+                </div>
+
+                <div class="lp-character lp-wolverine">
+                    <img src="assets/images/wolverine-perf.webp" alt="">
+                </div>
+
+
+                <!-- FOREGROUND CHARACTERS -->
+
+                <div class="lp-character lp-captain">
+                    <img src="assets/images/captain-perf.webp" alt="">
+                </div>
+
+                <div class="lp-character lp-shangchi">
+                    <img src="assets/images/shangchi-perf.webp" alt="">
+                </div>
+
+
+                <!-- PRIMARY CHARACTER -->
+
+                <div class="lp-character lp-doom">
+                    <img src="assets/images/doom.webp" alt="">
+                </div>
+
+
+                <!-- CINEMATIC DEBRIS -->
+
+                <div class="lp-debris lp-debris-left">
+                    <img src="assets/images/fragment-0-perf.webp" alt="">
+                </div>
+
+                <div class="lp-debris lp-debris-right">
+                    <img src="assets/images/fragment-4-perf.webp" alt="">
+                </div>
+
+                <div class="lp-debris lp-debris-small">
+                    <img src="assets/images/fragment-2.webp" alt="">
+                </div>
+
+
+                <!-- ATMOSPHERIC COMPOSITING -->
+
+
+                <div class="lp-ground-haze"></div>
+                <div class="lp-ground-occlusion"></div>
+                <div class="lp-mist"></div>
+                <div class="lp-floor-shadow"></div>
+
+                <div class="lp-vignette"></div>
+
+            </div>
+
+            <div class="title-shading"></div>
+
+            <div class="title-content">
+
+                <span class="title-kicker">
+
+                    EVERY UNIVERSE. ONE FATE.
+
+                </span>
+
+                <div class="logo-wrap">
+
+                    <!-- ORIGINAL MOVIE LOGO -->
+
+                    <img src="assets/images/doomsday-logo-perf.webp" class="final-logo" alt="Avengers Doomsday">
+
+
+                    <!-- MULTIVERSE REFLECTIONS -->
+
+                    <div class="logo-reflections" aria-hidden="true">
+
+                        <img src="assets/images/loki.png" class="reflection reflection-loki" alt="">
+
+                        <img src="assets/images/thor-optimized.webp" class="reflection reflection-thor" alt="">
+
+                        <img src="assets/images/captain-perf.webp" class="reflection reflection-captain" alt="">
+
+                        <img src="assets/images/wolverine-perf.webp" class="reflection reflection-wolverine" alt="">
+
+                        <img src="assets/images/reed-optimized.webp" class="reflection reflection-reed" alt="">
+
+                        <div class="reflection-tint"></div>
+
+                    </div>
+
+
+                    <!-- METALLIC SURFACE EFFECTS -->
+
+                    <div class="logo-metal-light"></div>
+
+                    <div class="logo-edge-light"></div>
+
+                    <div class="logo-shine"></div>
+                    <div class="audio-metal"></div>
+
+                </div>
+
+                <span class="title-tag">
+
+                    THE FINAL INCURSION
+
+                </span>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================
+     LIVING POSTER — INTERFACE
+====================================== -->
+
+        <div class="lp-interface" inert>
+
+            <header class="lp-header">
+
+                <a href="index.html" class="lp-brand">
+                    D/HQ<span>.</span>
+                </a>
+
+                <nav class="lp-navigation">
+
+                    <a href="#doom-story">The Incursion</a>
+
+                    <a href="landing.html#archive">Archive</a>
+
+                    <a href="landing.html#prepare">Watch Planner</a>
+
+                </nav>
+
+                <div class="lp-actions">
+
+                    <button id="lpSound">
+                        SOUND ON
+                    </button>
+
+                    <button id="lpReplay">
+                        REPLAY ↻
+                    </button>
+
+                </div>
+
+            </header>
+
+
+            <!-- LEFT EDITORIAL CONTENT -->
+
+            <div class="lp-description">
+
+                <span class="lp-eyebrow">
+                    01 / THE FINAL INCURSION
+                </span>
+
+                <h2>
+                    REALITIES<br>
+                    <em>COLLIDE.</em>
+                </h2>
+
+                <p>
+                    When worlds converge,
+                    nothing remains the same.
+                </p>
+
+            </div>
+
+
+            <!-- RIGHT EDITORIAL CONTENT -->
+
+            <div class="lp-universe-meta">
+
+                <span class="lp-eyebrow">
+                    MULTIVERSE ARCHIVE
+                </span>
+
+                <strong>09</strong>
+
+                <span>CHARACTERS / ONE DESTINY</span>
+
+                <a href="landing.html#archive">
+                    DISCOVER THE ROSTER ↗
+                </a>
+
+            </div>
+
+
+            <!-- CENTRAL CTA -->
+
+            <div class="lp-center-action">
+
+                <a href="#doom-story" class="lp-cta">
+
+                    EXPLORE THE MULTIVERSE
+
+                    <span>↗</span>
+
+                </a>
+
+            </div>
+
+
+            <!-- COUNTDOWN: RETAIN FOR JS -->
+
+            <div class="lp-countdown" hidden>
+
+                <div class="lp-timer">
+
+                    <div>
+                        <strong id="lpDays">--</strong>
+                        <small>DAYS</small>
+                    </div>
+
+                    <div>
+                        <strong id="lpHours">--</strong>
+                        <small>HOURS</small>
+                    </div>
+
+                    <div>
+                        <strong id="lpMinutes">--</strong>
+                        <small>MIN</small>
+                    </div>
+
+                </div>
+
+                <small class="lp-countdown-note"></small>
+
+            </div>
+
+
+            <!-- FOOTER -->
+
+            <div class="lp-footer">
+
+                <span>UNOFFICIAL FAN EXPERIENCE</span>
+
+                <span>THE MULTIVERSE SAGA</span>
+
+            </div>
+
+        </div>
+        <!-- =====================================
+     PHASE 09 — INCURSION EXPERIENCE
+====================================== -->
+
+        <div class="incursion-world" aria-hidden="true">
+
+
+            <!-- DARK TRANSITION -->
+
+            <div class="incursion-blackout"></div>
+            <!-- FOREGROUND BREAKOUT TYPOGRAPHY -->
+
+            <div class="incursion-breakout-copy">
+
+                <small>VICTOR VON DOOM</small>
+
+                <h2>
+                    BEYOND<br>
+                    <em>THE MASK.</em>
+                </h2>
+
+            </div>
+
+            <div class="incursion-breakout-meta">
+
+                <small>CHAPTER 02</small>
+
+                <h3>LATVERIA</h3>
+
+            </div>
+
+            <!-- DOCTOR DOOM MASK -->
+
+            <div class="incursion-mask-stage">
+
+                <div class="incursion-mask-image"></div>
+
+                <div class="incursion-mask-shadow"></div>
+
+                <div class="incursion-mask-light"></div>
+
+                <div class="incursion-mask-copy">
+
+                    <span>BEYOND THE MASK</span>
+
+                    <h2>
+
+                        A MAN.<br>
+
+                        A MONARCH.<br>
+
+                        <em>A MYTH.</em>
+
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <!-- LATVERIA THRONE ROOM -->
+
+            <div class="incursion-throne-stage">
+
+                <div class="incursion-throne-bg"></div>
+
+                <div class="incursion-throne-light"></div>
+
+                <div class="incursion-throne-shade"></div>
+
+                <div class="incursion-throne-character">
+
+                    <img src="assets/images/doom.webp" alt="">
+
+                </div>
+
+            </div>
+
+
+            <!-- FOREGROUND TRANSITION -->
+
+            <!-- EMERALD RIFT TRANSITION -->
+
+            <div class="incursion-rift" aria-hidden="true">
+
+                <div class="rift-glow"></div>
+
+                <div class="rift-core"></div>
+
+                <div class="rift-energy"></div>
+
+            </div>
+
+            <!-- CHAPTER TYPOGRAPHY -->
+
+            <div class="incursion-chapter">
+
+                <span class="incursion-chapter-index">
+
+                    CHAPTER 02 / LATVERIA
+
+                </span>
+
+                <h2 class="incursion-heading">
+
+                    <span class="incursion-line">
+
+                        <span>THE RISE</span>
+
+                    </span>
+
+                    <span class="incursion-line">
+
+                        <span class="incursion-accent">
+
+                            OF DOOM.
+
+                        </span>
+
+                    </span>
+
+                </h2>
+
+                <p class="incursion-chapter-description">
+
+                    A brilliant mind. An iron will.
+                    A vision of a world shaped by his own design.
+
+                </p>
+
+            </div>
+
+
+            <!-- CINEMATIC FRAME -->
+
+            <div class="incursion-vignette"></div>
+
+            <div class="incursion-bar incursion-bar-top"></div>
+
+            <div class="incursion-bar incursion-bar-bottom"></div>
+
+
+            <!-- CHAPTER INDICATOR -->
+
+            <div class="incursion-indicator">
+
+                <span>THE INCURSION</span>
+
+                <div class="incursion-progress-track">
+
+                    <div class="incursion-progress-fill"></div>
+
+                </div>
+
+                <span id="incursionProgress">00%</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- SCROLL CUE -->
+
+        <div class="lp-scroll-cue" aria-hidden="true">
+
+            <span>SCROLL TO ENTER LATVERIA</span>
+
+            <div class="lp-scroll-line"></div>
+
+        </div>
+        <!-- TRANSITION OVERLAY -->
+
+        <div class="shutters">
+
+            <div class="shutter shutter-left"></div>
+
+            <div class="shutter shutter-right"></div>
+
+        </div>
+
+
+        <canvas id="particles"></canvas>
+
+
+        <!-- CINEMATIC BARS -->
+
+        <div class="letterbox bar-top"></div>
+
+        <div class="letterbox bar-bottom"></div>
+
+
+        <!-- ENTRY -->
+
+        <div class="entry">
+
+            <div class="entry-copy">
+
+                <small>
+
+                    THE FINAL INCURSION
+
+                </small>
+
+                <h1>
+
+                    EVERY<br>
+
+                    <span>REALITY.</span>
+
+                </h1>
+
+                <button id="play">
+
+                    PLAY CINEMATIC ↗
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- CONTROLS -->
+
+        <div class="interface">
+
+            <div class="brand">D/HQ.</div>
+
+            <span class="disclaimer">
+
+                UNOFFICIAL FAN EXPERIENCE
+
+            </span>
+
+            <div class="controls">
+
+                <button id="sound">
+
+                    SOUND ON
+
+                </button>
+
+                <button id="skip">
+
+                    SKIP ↗
+
+                </button>
+
+                <button id="replay" hidden>
+
+                    REPLAY ↻
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>
+    <!-- =====================================
+     DOCTOR DOOM — CHARACTER STORY
+====================================== -->
+
+
+    <!-- =========================================
+     PHASE 10 — CHARACTER DOSSIER
+========================================== -->
+
+
+    <!-- =======================================
+     PHASE 10 — THE MULTIVERSE ROSTER
+======================================== -->
+
+    <section id="doom-story" class="doom-story roster-section">
+
+        <div class="roster-shell">
+
+            <!-- TOP BAR -->
+
+            <div class="roster-header">
+
+                <div class="roster-brand">
+                    <i></i>
+                    THE MULTIVERSE ARCHIVE
+                </div>
+
+                <span>02 / CHARACTER INDEX</span>
+
+            </div>
+
+
+            <!-- TITLE -->
+
+            <div class="roster-heading">
+
+                <div>
+
+                    <span class="roster-eyebrow">
+                        EVERY REALITY HAS A PLAYER
+                    </span>
+
+                    <h2>
+                        THE <em>ROSTER.</em>
+                    </h2>
+
+                </div>
+
+                <p>
+                    Sixteen characters. Different realities.
+                    One inevitable convergence.
+                </p>
+
+            </div>
+
+
+            <!-- CHARACTER GALLERY -->
+
+            <div class="roster-viewport" id="rosterViewport">
+
+                <div class="roster-track" id="rosterTrack">
+
+                    <!-- Character cards generated by JS -->
+
+                </div>
+
+            </div>
+
+
+            <!-- GALLERY FOOTER -->
+
+            <div class="roster-footer">
+
+                <div class="roster-current">
+
+                    <span id="rosterNumber">01 / 16</span>
+
+                    <h3 id="rosterName">
+                        Doctor Doom
+                    </h3>
+
+                </div>
+
+
+                <!-- PROGRESS -->
+
+                <div class="roster-progress">
+
+                    <div id="rosterProgress"></div>
+
+                </div>
+
+
+                <!-- CONTROLS -->
+
+                <div class="roster-controls">
+
+                    <button id="rosterPrev" aria-label="Previous character">
+
+                        ←
+
+                    </button>
+
+                    <button id="rosterNext" aria-label="Next character">
+
+                        →
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="roster-instruction">
+
+                <span>SELECT A CHARACTER TO EXPLORE</span>
+
+                <span>THE FINAL INCURSION / FAN ARCHIVE</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =======================================
+     FULLSCREEN CHARACTER DETAIL
+======================================== -->
+
+    <dialog id="rosterDetail" class="roster-detail">
+
+        <div class="rd-background" id="rdBackground"></div>
+
+        <div class="rd-shading"></div>
+
+        <div class="rd-poster" id="rdPoster">
+
+            <img id="rdImage" alt="">
+
+        </div>
+
+
+        <!-- DETAIL HEADER -->
+
+        <div class="rd-header">
+
+            <span>MULTIVERSE / CLASSIFIED ARCHIVE</span>
+
+            <button id="rdClose" aria-label="Close character profile">
+
+                CLOSE
+
+                <span>×</span>
+
+            </button>
+
+        </div>
+
+
+        <!-- CHARACTER INFORMATION -->
+
+        <div class="rd-content">
+
+            <div class="rd-info">
+
+                <span id="rdFaction" class="rd-faction"></span>
+
+                <h2 id="rdName"></h2>
+
+                <p id="rdAlias" class="rd-alias"></p>
+
+                <p id="rdBio" class="rd-bio"></p>
+
+                <div class="rd-abilities" id="rdAbilities"></div>
+
+            </div>
+
+
+            <!-- DOOMSDAY CONNECTION -->
+
+            <div class="rd-connection">
+
+                <span class="rd-label">
+                    MULTIVERSE INTELLIGENCE
+                </span>
+
+                <h3>
+                    THE DOOMSDAY<br>CONNECTION.
+                </h3>
+
+                <p id="rdConnection"></p>
+
+                <span id="rdStatus" class="rd-status"></span>
+
+            </div>
+
+        </div>
+
+
+        <!-- DETAIL NAVIGATION -->
+
+        <div class="rd-footer">
+
+            <span id="rdCounter">01 / 16</span>
+
+            <div>
+
+                <button id="rdPrev" aria-label="Previous character">
+                    ←
+                </button>
+
+                <button id="rdNext" aria-label="Next character">
+                    →
+                </button>
+
+            </div>
+
+        </div>
+
+    </dialog>
+
+
+
+    <!-- =========================================
+     MULTIVERSE GATEWAY
+========================================== -->
+
+    <section id="multiverse-gateway" class="multiverse-gateway">
+
+        <div class="mg-background"></div>
+
+        <div class="mg-shading"></div>
+
+        <div class="mg-grid"></div>
+
+
+        <!-- TOP METADATA -->
+
+        <div class="mg-header">
+
+            <span>03 / THE MULTIVERSE</span>
+
+            <span>REALITY ACCESS POINT</span>
+
+        </div>
+
+
+        <!-- MAIN CONTENT -->
+
+        <div class="mg-content">
+
+            <span class="mg-eyebrow">
+
+                YOUR JOURNEY BEGINS HERE
+
+            </span>
+
+            <h2>
+
+                <span>ONE WORLD</span>
+
+                <span>IS NOT</span>
+
+                <em>ENOUGH.</em>
+
+            </h2>
+
+            <p>
+
+                Discover the characters, stories and
+                interconnected realities that shape
+                the Marvel multiverse.
+
+            </p>
+
+            <a href="landing.html#archive" class="mg-button">
+
+                <span>EXPLORE THE ARCHIVE</span>
+
+                <span class="mg-arrow">↗</span>
+
+            </a>
+
+        </div>
+
+
+        <!-- BOTTOM METADATA -->
+
+        <div class="mg-footer">
+
+            <span>MULTIVERSE DATABASE</span>
+
+            <span>03 — ∞</span>
+
+        </div>
+
+    </section>
+
+
+
+    <audio id="bgm" src="assets/audio/bgm.mp3" preload="metadata">
+
+    </audio>
+
+    <!-- =====================================
+     04. BEFORE DOOMSDAY
+====================================== -->
+
+    <section id="sacredStage" class="sacred-stage" aria-label="Before Doomsday" hidden inert>
+
+        <canvas id="sacredCanvas" class="sacred-canvas" aria-hidden="true"></canvas>
+
+        <div class="sacred-vignette"></div>
+
+        <header class="sacred-header">
+
+            <div class="sacred-chapter">
+
+                <strong class="sacred-logo">D/HQ.</strong>
+
+                <span class="sacred-chapter-label">
+                    04 / BEFORE DOOMSDAY
+                </span>
+
+            </div>
+
+            <div class="sacred-search-wrap">
+
+                <input id="sacredSearch" class="sacred-search" placeholder="Search movies & series..."
+                    aria-label="Search movies and series" autocomplete="off">
+
+                <div id="sacredSearchResults" class="sacred-search-results" hidden></div>
+
+            </div>
+
+            <div class="sacred-chapter-actions">
+
+                <button id="timelineBack" type="button">
+                    &larr; NEXUS
+                </button>
+
+                <button id="timelineContinue" type="button">
+                    FINALE &rarr;
+                </button>
+
+            </div>
+
+        </header>
+
+        <div class="sacred-branch-control">
+
+            <label for="sacredBranch" class="sacred-label">
+                SELECT REALITY
+            </label>
+
+            <select id="sacredBranch"></select>
+
+            <button id="sacredOverview" class="sacred-overview-button" type="button">
+                ALL REALITIES
+            </button>
+
+        </div>
+
+        <div id="sacredNodes" class="sacred-node-layer"></div>
+
+        <div id="sacredIntro" class="sacred-intro">
+
+            <span class="sacred-label">
+                BEFORE THE FINAL CONVERGENCE
+            </span>
+
+            <h1>
+                THE SACRED
+                <em>TIMELINE.</em>
+            </h1>
+
+            <p>
+                Explore the stories that connect
+                the Marvel multiverse.
+            </p>
+
+        </div>
+
+        <div id="sacredArtwork" class="sacred-artwork" hidden>
+
+            <img id="sacredBackdrop" class="sacred-backdrop" alt="">
+
+        </div>
+
+        <div id="sacredMemory" class="sacred-memory" hidden>
+
+            <span id="sacredMemoryIndex" class="sacred-memory-index"></span>
+
+            <h2 id="sacredMemoryTitle"></h2>
+
+            <span id="sacredMemoryYear" class="sacred-memory-year"></span>
+
+            <p id="sacredMemorySummary" class="sacred-memory-summary"></p>
+
+            <button id="sacredExplore" class="sacred-primary" type="button">
+                EXPLORE MEMORY &#8599;
+            </button>
+
+        </div>
+
+        <nav id="sacredNavigation" class="sacred-navigation" aria-label="Browse timeline" hidden>
+
+            <button id="sacredPrevious" class="sacred-arrow" aria-label="Previous movie">
+                &larr;
+            </button>
+
+            <button id="sacredNext" class="sacred-arrow" aria-label="Next movie">
+                &rarr;
+            </button>
+
+        </nav>
+
+        <footer class="sacred-footer">
+
+            <span id="sacredCount"></span>
+
+            <div class="sacred-progress">
+
+                <div id="sacredProgress" class="sacred-progress-fill"></div>
+
+            </div>
+
+            <span id="sacredStatus"></span>
+
+        </footer>
+
+        <dialog id="sacredDetail" class="sacred-detail" aria-labelledby="sacredDetailTitle">
+
+            <button id="sacredDetailClose" class="sacred-detail-close" aria-label="Close movie details">
+                &times;
+            </button>
+
+            <img id="sacredDetailImage" class="sacred-detail-image" alt="" hidden>
+
+            <div class="sacred-detail-body">
+
+                <span class="sacred-label">
+                    TEMPORAL MEMORY
+                </span>
+
+                <h2 id="sacredDetailTitle" class="sacred-detail-title"></h2>
+
+                <p id="sacredDetailMeta"></p>
+
+                <p id="sacredDetailOverview" class="sacred-detail-overview"></p>
+
+                <h3>Archive personnel</h3>
+
+                <div id="sacredCast" class="sacred-cast"></div>
+
+                <p>
+                    This product uses the TMDB API but
+                    is not endorsed or certified by TMDB.
+                </p>
+
+                <a href="https://www.themoviedb.org/" target="_blank" rel="noopener noreferrer">
+                    THE MOVIE DATABASE
+                </a>
+
+            </div>
+
+        </dialog>
+
+    </section>
+
+
+    <!-- =====================================
+     05. THE FINAL CONVERGENCE
+====================================== -->
+
+    <section id="finalConvergence" class="fc-scene" aria-label="The Final Convergence" hidden inert>
+
+        <div class="fc-background"></div>
+
+        <div class="fc-light"></div>
+
+        <div class="fc-content">
+
+            <p class="fc-kicker fc-reveal">
+                THE FINAL CONVERGENCE
+            </p>
+
+            <h2 class="fc-title fc-reveal">
+                EVERY REALITY.
+                <span>ONE FATE.</span>
+            </h2>
+
+            <img src="assets/images/doomsday-logo-perf.webp" class="fc-logo fc-reveal" alt="Avengers Doomsday">
+
+        </div>
+
+        <nav class="fc-controls">
+
+            <button id="finaleBack">
+                &larr; RETURN TO TIMELINE
+            </button>
+
+            <button id="finaleRestart">
+                RESTART EXPERIENCE &#8635;
+            </button>
+
+        </nav>
+
+        <footer class="fc-footer">
+
+            UNOFFICIAL FAN EXPERIENCE / D/HQ.
+
+        </footer>
+
+    </section>
+</body>
+
+</html>
